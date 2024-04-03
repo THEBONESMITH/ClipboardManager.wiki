@@ -6,7 +6,7 @@ Welcome to ClipboardManager! This macOS app is designed to enhance your clipboar
 
 To get started with ClipboardManager5, follow these steps:
 
-1. Download the latest version of ClipboardManager5 from the GitHub releases page.
+1. Download the latest version of ClipboardManager from the GitHub releases page.
 2. Unzip the downloaded file.
 3. Drag the ClipboardManager application to your Applications folder.
 4. Launch ClipboardManager from your Applications folder.
